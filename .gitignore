@@ -1,0 +1,10 @@
+*.fastq*
+*.fasta
+*.gbk
+*.gff
+*.sam
+*.bam
+spades_*
+quast_*
+prokka_*
+*:Zone.Identifier
